@@ -164,3 +164,7 @@ gobuster dir -u http://bricks.thm -w /usr/share/wordlists/SecLists/Discovery/Web
 
 - Risky Business: <https://risky.biz/netcasts/risky-business/>
 - IppSec: <https://www.youtube.com/@ippsec/videos>
+
+# CTF
+
+- 350+ THM rooms: <https://github.com/uttambodara/TryHackMeRoadmap#web>
